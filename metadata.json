@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma de Trigonometría y Lógica Décimo",
+  "description": "Plataforma educativa gamificada de trigonometría y pensamiento lógico-matemático para estudiantes y profesores de grado décimo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
